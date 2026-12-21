@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "collected_at": "2026-12-21 06:34:54 (UTC+8)",
+ "collected_at": "2026-12-21 10:21:27 (UTC+8)",
  "steam": {
   "players": 2597,
   "reviews": {
@@ -293,11 +293,11 @@
   "anchors": [
    {
     "title": "《黑神话：悟空》发售日预告 | 2024.8.20，直面天命",
-    "views": 16081736,
+    "views": 16081754,
     "danmaku": 31533,
-    "likes": 835577,
+    "likes": 835578,
     "coins": 646560,
-    "favorites": 179054,
+    "favorites": 179052,
     "shares": 354860,
     "pubdate": 1702001851,
     "bvid": "BV1SQ4y1V7do",
@@ -305,7 +305,7 @@
    },
    {
     "title": "《黑神话：悟空》WeGame预告 | 2024.8.20同步发售",
-    "views": 8162151,
+    "views": 8162159,
     "danmaku": 13092,
     "likes": 433459,
     "coins": 218237,
@@ -317,11 +317,11 @@
    },
    {
     "title": "《黑神话：悟空》现已开启预购 | 2024.8.20，直面天命",
-    "views": 13637649,
+    "views": 13637660,
     "danmaku": 13326,
-    "likes": 573602,
+    "likes": 573603,
     "coins": 299082,
-    "favorites": 91283,
+    "favorites": 91282,
     "shares": 214467,
     "pubdate": 1717795827,
     "bvid": "BV1ex4y1J7JE",
@@ -329,11 +329,11 @@
    },
    {
     "title": "《黑神话：悟空》最终预告 | 8月20日，重走西游",
-    "views": 25022118,
+    "views": 25022164,
     "danmaku": 112967,
     "likes": 1565036,
     "coins": 1327834,
-    "favorites": 367794,
+    "favorites": 367793,
     "shares": 630405,
     "pubdate": 1723082400,
     "bvid": "BV1oH4y1c7Kk",
@@ -341,23 +341,23 @@
    },
    {
     "title": "游戏科学新作《黑神话：钟馗》先导预告",
-    "views": 16598723,
+    "views": 16598754,
     "danmaku": 256858,
     "likes": 1074938,
     "coins": 532970,
-    "favorites": 189993,
-    "shares": 542430,
+    "favorites": 189992,
+    "shares": 542431,
     "pubdate": 1755633699,
     "bvid": "BV1sHePzWEbG",
     "name": "游戏科学新作《黑神话：钟馗》先导预告"
    },
    {
     "title": "游戏科学拜个早年，《黑神话：钟馗》6分钟实机小短片",
-    "views": 11057145,
+    "views": 11057235,
     "danmaku": 84441,
-    "likes": 710031,
-    "coins": 354668,
-    "favorites": 122021,
+    "likes": 710029,
+    "coins": 354669,
+    "favorites": 122022,
     "shares": 307765,
     "pubdate": 1770688800,
     "bvid": "BV11PcgzWEJp",
@@ -365,12 +365,12 @@
    },
    {
     "title": "《黑神话：钟馗》15分钟实机演示",
-    "views": 14568392,
-    "danmaku": 156917,
-    "likes": 995015,
-    "coins": 741396,
-    "favorites": 234591,
-    "shares": 507534,
+    "views": 14569002,
+    "danmaku": 156921,
+    "likes": 995029,
+    "coins": 741405,
+    "favorites": 234595,
+    "shares": 507536,
     "pubdate": 1787191200,
     "bvid": "BV1kS8H6VERt",
     "name": "《黑神话：钟馗》15分钟实机演示"
@@ -379,7 +379,7 @@
   "hot": [
    {
     "title": "游戏科学新作《黑神话：钟馗》先导预告",
-    "play": 16592763,
+    "play": 16598754,
     "pubdate": 1755633699,
     "bvid": "BV1sHePzWEbG",
     "author": "黑神话",
@@ -387,7 +387,7 @@
    },
    {
     "title": "《黑神话：钟馗》15分钟实机演示",
-    "play": 14484741,
+    "play": 14569002,
     "pubdate": 1787191200,
     "bvid": "BV1kS8H6VERt",
     "author": "黑神话",
@@ -395,7 +395,7 @@
    },
    {
     "title": "游戏科学拜个早年，《黑神话：钟馗》6分钟实机小短片",
-    "play": 11050716,
+    "play": 11057235,
     "pubdate": 1770688800,
     "bvid": "BV11PcgzWEJp",
     "author": "黑神话",
@@ -403,7 +403,7 @@
    },
    {
     "title": "黑神话三部曲？【悟空+钟馗+姜子牙】游戏科学真有你的",
-    "play": 3774946,
+    "play": 3774991,
     "pubdate": 1722382200,
     "bvid": "BV1zE421w7Mj",
     "author": "Will游戏堂",
@@ -411,7 +411,7 @@
    },
    {
     "title": "【万字硬核考据】全方位拆解《黑钟馗》-主角/怪物/战斗/剧情/符箓",
-    "play": 3070801,
+    "play": 3073987,
     "pubdate": 1787232927,
     "bvid": "BV1Ew8P6pEUE",
     "author": "天师道的白山正",
@@ -419,7 +419,7 @@
    },
    {
     "title": "【IGN】《黑神话：钟馗》实机演示",
-    "play": 2906453,
+    "play": 2945917,
     "pubdate": 1787191500,
     "bvid": "BV1SDbZ6sETi",
     "author": "IGN中国",
@@ -427,7 +427,7 @@
    },
    {
     "title": "游戏科学《黑神话：钟馗》全新 6 分钟实机",
-    "play": 2762127,
+    "play": 2762164,
     "pubdate": 1770691299,
     "bvid": "BV1S7FUzNEiZ",
     "author": "英伟达GeForce",
@@ -435,7 +435,7 @@
    },
    {
     "title": "《黑神话：牛来》",
-    "play": 2662771,
+    "play": 2663762,
     "pubdate": 1787367662,
     "bvid": "BV1UR8C6JEs8",
     "author": "增殖的发呆",
@@ -443,7 +443,7 @@
    },
    {
     "title": "《钟馗》马年预告发布一个月后，我发现了点不一样的.....",
-    "play": 2506077,
+    "play": 2506098,
     "pubdate": 1772441709,
     "bvid": "BV1b5PjzQEET",
     "author": "Milk牛乃K",
@@ -451,7 +451,7 @@
    },
    {
     "title": "【IGN】《黑神话：钟馗》先导预告 | gamescom 2025",
-    "play": 2452438,
+    "play": 2452685,
     "pubdate": 1755634476,
     "bvid": "BV1sseKzFEPc",
     "author": "IGN中国",
@@ -459,7 +459,7 @@
    },
    {
     "title": "震撼世界！当《黑神话·钟馗》走进现实，中式美学天花板在此！",
-    "play": 2396464,
+    "play": 2401937,
     "pubdate": 1792144800,
     "bvid": "BV18XJC6sE7i",
     "author": "东尼ookii",
@@ -467,7 +467,7 @@
    },
    {
     "title": "什么？黑神话钟馗抢先版",
-    "play": 2343028,
+    "play": 2345025,
     "pubdate": 1757846592,
     "bvid": "BV1o7pczuE2V",
     "author": "Z贤者",
@@ -475,7 +475,7 @@
    },
    {
     "title": "全面拆解钟馗隐藏细节！《黑神话钟馗》PV逐帧解析",
-    "play": 2330158,
+    "play": 2331688,
     "pubdate": 1787217575,
     "bvid": "BV1Ns8w6fE4k",
     "author": "利维坦mY",
@@ -483,7 +483,7 @@
    },
    {
     "title": "《黑神话：钟馗》预告片解析——捉山中鬼易，斩心中鬼难！【毒舌的南瓜】",
-    "play": 2302567,
+    "play": 2302779,
     "pubdate": 1755702647,
     "bvid": "BV1nyeGz6EVs",
     "author": "毒舌的南瓜",
@@ -491,7 +491,7 @@
    },
    {
     "title": "曾经引爆全网的饥饿拉姆!结局到底多黑暗!？",
-    "play": 2243709,
+    "play": 2244172,
     "pubdate": 1755684000,
     "bvid": "BV1CXeuzqEKX",
     "author": "爱吃凤梨的枫栗",
@@ -499,7 +499,7 @@
    },
    {
     "title": "今年房租又降了！刚交了70000，房东没想到我们能租满五年",
-    "play": 2162366,
+    "play": 2174565,
     "pubdate": 1787311204,
     "bvid": "BV1Ph8i6XE5x",
     "author": "某天的游戏小屋",
@@ -507,7 +507,7 @@
    },
    {
     "title": "《黑神话：钟馗》实机终极深扒，游科成为世界第一ARPG开发商的底气！【游戏之外】",
-    "play": 1972382,
+    "play": 1978913,
     "pubdate": 1787213588,
     "bvid": "BV1Vxbf6aE9H",
     "author": "智能路障",
@@ -515,7 +515,7 @@
    },
    {
     "title": "你告诉我这是黑神话钟馗？",
-    "play": 1741140,
+    "play": 1749802,
     "pubdate": 1757728800,
     "bvid": "BV1Jfp5zUEdx",
     "author": "拧不动啊真拧不动",
@@ -523,7 +523,7 @@
    },
    {
     "title": "全面揭晓钟馗悟空的隐藏关联！《黑神话钟馗》PV终极解析",
-    "play": 1708999,
+    "play": 1709173,
     "pubdate": 1755688819,
     "bvid": "BV15Xegz4EXQ",
     "author": "利维坦mY",
@@ -531,7 +531,7 @@
    },
    {
     "title": "真神炸场！《黑神话：钟馗》解析，中国捉鬼大神的前世今生！",
-    "play": 1651596,
+    "play": 1651770,
     "pubdate": 1755693204,
     "bvid": "BV18HegzmE6f",
     "author": "文化遗产搬运委员会",
@@ -545,7 +545,6 @@
   "topics": []
  },
  "errors": {
-  "steam": "Expecting value: line 1 column 1 (char 0)",
-  "bili_hot_preserved": "hot list kept from previous snapshot"
+  "steam": "Expecting value: line 1 column 1 (char 0)"
  }
 }
