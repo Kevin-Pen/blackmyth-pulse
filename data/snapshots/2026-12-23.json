@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "collected_at": "2026-12-23 00:58:40 (UTC+8)",
+ "collected_at": "2026-12-23 06:11:35 (UTC+8)",
  "steam": {
   "players": 2597,
   "reviews": {
@@ -293,7 +293,7 @@
   "anchors": [
    {
     "title": "《黑神话：悟空》发售日预告 | 2024.8.20，直面天命",
-    "views": 16082077,
+    "views": 16082104,
     "danmaku": 31533,
     "likes": 835578,
     "coins": 646560,
@@ -305,9 +305,9 @@
    },
    {
     "title": "《黑神话：悟空》WeGame预告 | 2024.8.20同步发售",
-    "views": 8162260,
+    "views": 8162271,
     "danmaku": 13092,
-    "likes": 433459,
+    "likes": 433460,
     "coins": 218239,
     "favorites": 57192,
     "shares": 141223,
@@ -317,11 +317,11 @@
    },
    {
     "title": "《黑神话：悟空》现已开启预购 | 2024.8.20，直面天命",
-    "views": 13638055,
+    "views": 13638090,
     "danmaku": 13326,
-    "likes": 573604,
+    "likes": 573605,
     "coins": 299088,
-    "favorites": 91279,
+    "favorites": 91278,
     "shares": 214468,
     "pubdate": 1717795827,
     "bvid": "BV1ex4y1J7JE",
@@ -329,11 +329,11 @@
    },
    {
     "title": "《黑神话：悟空》最终预告 | 8月20日，重走西游",
-    "views": 25023644,
+    "views": 25023755,
     "danmaku": 112976,
     "likes": 1565057,
     "coins": 1327854,
-    "favorites": 367779,
+    "favorites": 367780,
     "shares": 630409,
     "pubdate": 1723082400,
     "bvid": "BV1oH4y1c7Kk",
@@ -341,11 +341,11 @@
    },
    {
     "title": "游戏科学新作《黑神话：钟馗》先导预告",
-    "views": 16599709,
+    "views": 16599774,
     "danmaku": 256861,
     "likes": 1074951,
     "coins": 532979,
-    "favorites": 189986,
+    "favorites": 189985,
     "shares": 542435,
     "pubdate": 1755633699,
     "bvid": "BV1sHePzWEbG",
@@ -353,11 +353,11 @@
    },
    {
     "title": "游戏科学拜个早年，《黑神话：钟馗》6分钟实机小短片",
-    "views": 11058874,
+    "views": 11058964,
     "danmaku": 84445,
     "likes": 710051,
     "coins": 354685,
-    "favorites": 122022,
+    "favorites": 122020,
     "shares": 307770,
     "pubdate": 1770688800,
     "bvid": "BV11PcgzWEJp",
@@ -365,12 +365,12 @@
    },
    {
     "title": "《黑神话：钟馗》15分钟实机演示",
-    "views": 14581803,
-    "danmaku": 156966,
-    "likes": 995290,
-    "coins": 741507,
-    "favorites": 234610,
-    "shares": 507605,
+    "views": 14582556,
+    "danmaku": 156971,
+    "likes": 995308,
+    "coins": 741515,
+    "favorites": 234614,
+    "shares": 507606,
     "pubdate": 1787191200,
     "bvid": "BV1kS8H6VERt",
     "name": "《黑神话：钟馗》15分钟实机演示"
@@ -541,7 +541,7 @@
   "hot_error": null
  },
  "weibo": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "topics": []
  },
  "errors": {
