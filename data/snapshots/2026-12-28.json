@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "collected_at": "2026-12-28 10:57:30 (UTC+8)",
+ "collected_at": "2026-12-28 19:55:17 (UTC+8)",
  "steam": {
   "players": 2597,
   "reviews": {
@@ -293,11 +293,11 @@
   "anchors": [
    {
     "title": "《黑神话：悟空》发售日预告 | 2024.8.20，直面天命",
-    "views": 16083006,
+    "views": 16083066,
     "danmaku": 31533,
-    "likes": 835590,
+    "likes": 835591,
     "coins": 646566,
-    "favorites": 178997,
+    "favorites": 178995,
     "shares": 354861,
     "pubdate": 1702001851,
     "bvid": "BV1SQ4y1V7do",
@@ -305,7 +305,7 @@
    },
    {
     "title": "《黑神话：悟空》WeGame预告 | 2024.8.20同步发售",
-    "views": 8162559,
+    "views": 8162579,
     "danmaku": 13092,
     "likes": 433460,
     "coins": 218240,
@@ -317,11 +317,11 @@
    },
    {
     "title": "《黑神话：悟空》现已开启预购 | 2024.8.20，直面天命",
-    "views": 13639229,
+    "views": 13639313,
     "danmaku": 13328,
-    "likes": 573613,
+    "likes": 573614,
     "coins": 299092,
-    "favorites": 91265,
+    "favorites": 91263,
     "shares": 214470,
     "pubdate": 1717795827,
     "bvid": "BV1ex4y1J7JE",
@@ -329,23 +329,23 @@
    },
    {
     "title": "《黑神话：悟空》最终预告 | 8月20日，重走西游",
-    "views": 25028920,
-    "danmaku": 112981,
-    "likes": 1565108,
+    "views": 25029398,
+    "danmaku": 112982,
+    "likes": 1565113,
     "coins": 1327898,
-    "favorites": 367715,
-    "shares": 630429,
+    "favorites": 367717,
+    "shares": 630432,
     "pubdate": 1723082400,
     "bvid": "BV1oH4y1c7Kk",
     "name": "《黑神话：悟空》最终预告 | 8月20日，重走西游"
    },
    {
     "title": "游戏科学新作《黑神话：钟馗》先导预告",
-    "views": 16602201,
-    "danmaku": 256867,
-    "likes": 1074979,
-    "coins": 532989,
-    "favorites": 189934,
+    "views": 16602396,
+    "danmaku": 256868,
+    "likes": 1074980,
+    "coins": 532991,
+    "favorites": 189929,
     "shares": 542454,
     "pubdate": 1755633699,
     "bvid": "BV1sHePzWEbG",
@@ -353,11 +353,11 @@
    },
    {
     "title": "游戏科学拜个早年，《黑神话：钟馗》6分钟实机小短片",
-    "views": 11062523,
+    "views": 11062687,
     "danmaku": 84449,
-    "likes": 710089,
-    "coins": 354702,
-    "favorites": 121989,
+    "likes": 710093,
+    "coins": 354704,
+    "favorites": 121988,
     "shares": 307781,
     "pubdate": 1770688800,
     "bvid": "BV11PcgzWEJp",
@@ -365,12 +365,12 @@
    },
    {
     "title": "《黑神话：钟馗》15分钟实机演示",
-    "views": 14614158,
-    "danmaku": 157055,
-    "likes": 996097,
-    "coins": 741818,
-    "favorites": 234692,
-    "shares": 507735,
+    "views": 14616596,
+    "danmaku": 157058,
+    "likes": 996158,
+    "coins": 741831,
+    "favorites": 234690,
+    "shares": 507743,
     "pubdate": 1787191200,
     "bvid": "BV1kS8H6VERt",
     "name": "《黑神话：钟馗》15分钟实机演示"
@@ -546,6 +546,7 @@
  },
  "errors": {
   "steam": "Expecting value: line 1 column 1 (char 0)",
-  "bili_hot_preserved": "hot list kept from previous snapshot"
+  "bili_hot_preserved": "hot list kept from previous snapshot",
+  "weibo": "HTTP Error 503: Backend.max_conn reached"
  }
 }
